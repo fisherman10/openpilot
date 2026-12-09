@@ -77,7 +77,7 @@ SpinboxControl::SpinboxControl(const QString &param, const QString &title, const
   reboot_required = reboot_req;
   spinbox.setRange(range[0], range[1]);
   spinbox.setSingleStep(range[2]);
-  spinbox.setDecimals(1);
+  spinbox.setDecimals(2);
   spinbox.setObjectName("spinbox");
 
   // set default value, must set after setRange
