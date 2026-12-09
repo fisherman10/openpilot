@@ -142,7 +142,7 @@ SpinboxControl::SpinboxControl(const QString &param, const QString &title, const
     }
   )");
 
-  spinbox.setFixedSize(400, 100);
+  spinbox.setFixedSize(430, 100);
   hlayout->addWidget(&spinbox);
 
   // remove the highlighting effect

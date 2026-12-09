@@ -86,7 +86,7 @@ public slots:
     }
   };
   void setParams(double param_value) {
-  std::string param_value_str = QString::number(param_value).toStdString();
+  std::string param_value_str = QString::number(param_value, 'f', 2).toStdString();
     params.put(key, param_value_str);
   }
   void setEnabled(bool enabled) { spinbox.setEnabled(enabled); };
