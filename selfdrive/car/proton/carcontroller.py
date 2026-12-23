@@ -42,8 +42,8 @@ class CarControllerParams():
 
     # for torque limit calculation
 
-    self.STEER_DELTA_UP = 3                      # torque increase per refresh, 0.8s to max
-    self.STEER_DELTA_DOWN = 9                    # torque decrease per refresh
+    self.STEER_DELTA_UP = 4                      # torque increase per refresh, 0.8s to max
+    self.STEER_DELTA_DOWN = 8                    # torque decrease per refresh
 
 class CarController():
   def __init__(self, dbc_name, CP, VM):
