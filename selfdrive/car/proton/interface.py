@@ -47,7 +47,7 @@ class CarInterface(CarInterfaceBase):
       ret.lateralTuning.pid.kpV = [0.06, 0.10, 0.13, 0.15, 0.16]
       ret.lateralTuning.pid.kiBP = [0., 30., 40.]
       ret.lateralTuning.pid.kiV = [0.012, 0.013, 0.015]
-      ret.lateralTuning.pid.kf = 0.000093783200000000000
+      ret.lateralTuning.pid.kf = 0.000093783300000000000
 
       ret.longitudinalTuning.kpBP = [0., 5., 20.]
       ret.longitudinalTuning.kpV = [0, 0, 0]
